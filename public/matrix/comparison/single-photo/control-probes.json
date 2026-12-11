@@ -1,0 +1,141 @@
+{
+  "matrix": {
+    "dial-caliper": {
+      "jawDisplacementMm": 0.635,
+      "pointerChangeDeg": -90,
+      "limitMm": 150
+    },
+    "bench-vise": {
+      "spindleInputDeg": 360,
+      "jawDisplacementMm": 4
+    },
+    "forklift": {
+      "handwheelInputDeg": 90,
+      "rearSteeringDeltaDeg": -18
+    },
+    "tool-drawer": [
+      {
+        "drawer": "Drawer A1",
+        "middleMm": [
+          100,
+          100
+        ],
+        "innerMm": [
+          200,
+          200
+        ]
+      },
+      {
+        "drawer": "Drawer A2",
+        "middleMm": [
+          100,
+          100
+        ],
+        "innerMm": [
+          200,
+          200
+        ]
+      },
+      {
+        "drawer": "Drawer B",
+        "middleMm": [
+          100,
+          100
+        ],
+        "innerMm": [
+          200,
+          200
+        ]
+      },
+      {
+        "drawer": "Drawer C",
+        "middleMm": [
+          100,
+          100
+        ],
+        "innerMm": [
+          200,
+          200
+        ]
+      },
+      {
+        "drawer": "Drawer D",
+        "middleMm": [
+          100,
+          100
+        ],
+        "innerMm": [
+          200,
+          200
+        ]
+      },
+      {
+        "drawer": "Drawer E",
+        "middleMm": [
+          100,
+          100
+        ],
+        "innerMm": [
+          200,
+          200
+        ]
+      },
+      {
+        "drawer": "Drawer F",
+        "middleMm": [
+          100,
+          100
+        ],
+        "innerMm": [
+          200,
+          200
+        ]
+      },
+      {
+        "drawer": "Drawer G",
+        "middleMm": [
+          100,
+          100
+        ],
+        "innerMm": [
+          200,
+          200
+        ]
+      }
+    ]
+  },
+  "astra": {
+    "dial-caliper": {
+      "variant": "freeSlide",
+      "jawInputMm": 0.635,
+      "pointerChangeDeg": 0.0,
+      "limitMm": 152.40000188350677
+    },
+    "bench-vise": {
+      "variant": "JointSimulation",
+      "spindleInputDeg": 360,
+      "jawDisplacementMm": 0.0,
+      "joints": [
+        "LinearGuide",
+        "ThrustBearing"
+      ]
+    },
+    "forklift": {
+      "rim": "/Forklift/Travel/Chassis/FootwellAndControls/SteeringWheelRim",
+      "rigidOwner": "/Forklift/Travel/Chassis",
+      "joints": [
+        "LoadWheel_LBearing",
+        "LoadWheel_RBearing",
+        "SteerWheel_LBearing",
+        "SteerWheel_RBearing",
+        "MastTrunnion",
+        "MastExtension",
+        "CarriageTravel"
+      ]
+    },
+    "tool-drawer": {
+      "slideMemberPairs": 8,
+      "middleRails": []
+    }
+  }
+}

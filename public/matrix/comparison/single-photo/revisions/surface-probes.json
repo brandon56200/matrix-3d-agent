@@ -1,0 +1,36 @@
+{
+  "bench-vise": {
+    "label": "Crossbar",
+    "vanilla": {
+      "target": "/BenchVise/SpindleAndHandle/SlidingTommyBar",
+      "samples": 256,
+      "within1mm": 39,
+      "within2mm": 48,
+      "within5mm": 256
+    },
+    "matrix": {
+      "target": "/HEUER_100120/MovingJaw/Spindle/SlidingBar/BarAndFlaredStops",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    }
+  },
+  "pallet-jack": {
+    "label": "Left fork channel",
+    "vanilla": {
+      "target": "/PalletJack/LiftCarriage/WeldedFrame/LeftFork",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    },
+    "matrix": {
+      "target": "/H1043/LiftFrame/Weldment34/Fork_L/FoldedChannel",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    }
+  }
+}

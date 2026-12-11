@@ -1,0 +1,51 @@
+{
+  "bench-vise": {
+    "asset": "bench-vise",
+    "method": "matrix",
+    "source": "revisions/bench-vise.usdz",
+    "sha256": "440916376244ff47fe9c08e0db387e447b0e21105a1197ec0a7a95443ac3950b",
+    "root": "/HEUER_100120",
+    "configuration": {
+      "appearance": "ClassColor"
+    },
+    "shapeInstances": 9,
+    "parentSHA256": "208666523d6d1de114c2cb01feb21b3c273d3d386f6afe721e9c1b9400986ed6",
+    "contactMeshes": [
+      "/HEUER_100120/FixedBody/RearForgingAndFoot",
+      "/HEUER_100120/MovingJaw/FrontForging",
+      "/HEUER_100120/MovingJaw/Guide/SlottedRunner",
+      "/HEUER_100120/MovingJaw/Spindle/HeadAndScrewEnvelope",
+      "/HEUER_100120/MovingJaw/Spindle/SlidingBar/BarAndFlaredStops",
+      "/HEUER_100120/FixedBody/GuideAdjuster",
+      "/HEUER_100120/MovingJaw/Spindle/SplitRetainingRing",
+      "/HEUER_100120/MovingJaw/AxialThrustSeat",
+      "/HEUER_100120/FixedBody/NutSleeve"
+    ]
+  },
+  "pallet-jack": {
+    "asset": "pallet-jack",
+    "method": "matrix",
+    "source": "revisions/pallet-jack.usdz",
+    "sha256": "b696c32bd4025d67b14c45db4cc88483ca95039e9306f5bfdd2d90c3bbd414a1",
+    "root": "/H1043",
+    "configuration": {},
+    "shapeInstances": 14,
+    "parentSHA256": "423425eb78152552dd45a3b5e318e4f5680b83392dc02bf64467bea7f68cb7be",
+    "contactMeshes": [
+      "/H1043/LiftFrame/Weldment34/Fork_L/FoldedChannel",
+      "/H1043/LiftFrame/Weldment34/Fork_L/EntryRoller33/Roller",
+      "/H1043/LiftFrame/Weldment34/Cheek_L/InclinedSideSheet",
+      "/H1043/LiftFrame/Weldment34/Fork_R/FoldedChannel",
+      "/H1043/LiftFrame/Weldment34/Fork_R/EntryRoller33/Roller",
+      "/H1043/LiftFrame/Weldment34/Cheek_R/InclinedSideSheet",
+      "/H1043/LiftFrame/Weldment34/RearTie",
+      "/H1043/LiftFrame/Weldment34/SaddleCap",
+      "/H1043/LiftFrame/Carrier31_L/LoadWheel32/Tread",
+      "/H1043/LiftFrame/Carrier31_R/LoadWheel32/Tread",
+      "/H1043/SteerYaw/SteerWheel8_L/Tread",
+      "/H1043/SteerYaw/SteerWheel8_R/Tread",
+      "/H1043/SteerYaw/PumpFoot",
+      "/H1043/SteerYaw/RamBarrel"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+@font-face{font-family:FigurePlex;src:url('/matrix/fonts/ibm-plex-sans-latin-400-normal.woff2') format('woff2');font-display:swap}
+.studioEmbed{--ink:#f1ede4;--paper:#1e1d1a;--rule:#494640;--muted:#c2beb5;height:100dvh;min-height:0;position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font:13px/1.4 FigurePlex,Arial,sans-serif;color-scheme:dark}
+@media(prefers-color-scheme:light){.studioEmbed{--ink:#121110;--paper:#e7e3da;--rule:#c3bfb4;--muted:#57554e;color-scheme:light}}
+.studioEmbed header,.studioEmbed .navigation,.studioEmbed .asset-summary,.studioEmbed .grips,.studioEmbed details,.studioEmbed .controls h2,.studioEmbed .scene-label,.studioEmbed #setting,.studioEmbed #motor,.studioEmbed #tidelPanel label,.studioEmbed #block{display:none}
+.studioEmbed main{height:100%;min-height:0;display:grid;grid-template-rows:minmax(0,1fr) 43px;grid-template-columns:minmax(0,1fr) auto;align-items:center;overflow:hidden}
+.studioEmbed .workspace,.studioEmbed aside{display:contents}
+.studioEmbed #stage{grid-column:1/-1;grid-row:1;width:100%;height:100%}
+.studioEmbed .toolbar{grid-column:2;grid-row:2;padding:0 10px 0 0;border:0}
+.studioEmbed #simulationPanel,.studioEmbed #tidelPanel{grid-column:1;grid-row:2;border:0;padding:0 0 0 10px;display:flex;gap:8px;align-items:center}
+.studioEmbed .controls[hidden]{display:none!important}
+.studioEmbed button:not(.dot),.studioEmbed select{font:inherit;font-size:12px;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:5px;padding:4px 8px;min-width:0}
+.studioEmbed button:not(.dot):hover{border-color:var(--muted)}
+.studioEmbed .actions{gap:6px}
+.studioEmbed:is([data-asset="platform-scale"],[data-asset="conveyor"]) #block{display:block}
+.studioEmbed #beltSwitch,.studioEmbed #calView{margin:0}.studioEmbed #calView{font-size:12px}
+.studioEmbed #response{right:8px;top:8px;width:35%;height:33%}.studioEmbed #response.left{left:8px;right:auto}
+.studioEmbed #status,.studioEmbed #responseLabel{font:11px/1.3 FigurePlex,Arial,sans-serif;background:#181815df;color:#f1ede4}.studioEmbed #status{bottom:8px;left:8px;border-radius:4px}
+.studioEmbed .dot{background:#283122ed;border-color:#f1ede4;color:#fff}
+@media(max-width:470px){.studioEmbed #responseLabel{font-size:10px}.studioEmbed #simulationPanel{gap:4px}.studioEmbed #calView{font-size:0}.studioEmbed #calSelect{margin-left:0}}

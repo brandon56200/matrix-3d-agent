@@ -1,0 +1,288 @@
+{
+  "matrix": {
+    "assetSHA256": "31fa4c5eccbd6fca02c2fac863760e4cbc7666512822a392e01e92d572bb31ff",
+    "tineHits": 14,
+    "tineTests": 14,
+    "gapFalseHits": 0,
+    "gapTests": 7,
+    "p95HeightErrorMm": 0.136,
+    "samples": [
+      {
+        "condition": "on_tine",
+        "fraction": 0.3,
+        "body": "/Forklift/ForkLeft",
+        "hitExpectedBody": true,
+        "errorMm": 0.16
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.3,
+        "body": "/Forklift/ForkRight",
+        "hitExpectedBody": true,
+        "errorMm": 0.043
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.3,
+        "unexpectedHit": false
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.4,
+        "body": "/Forklift/ForkLeft",
+        "hitExpectedBody": true,
+        "errorMm": 0.123
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.4,
+        "body": "/Forklift/ForkRight",
+        "hitExpectedBody": true,
+        "errorMm": 0.031
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.4,
+        "unexpectedHit": false
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.5,
+        "body": "/Forklift/ForkLeft",
+        "hitExpectedBody": true,
+        "errorMm": 0.085
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.5,
+        "body": "/Forklift/ForkRight",
+        "hitExpectedBody": true,
+        "errorMm": 0.018
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.5,
+        "unexpectedHit": false
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.6,
+        "body": "/Forklift/ForkLeft",
+        "hitExpectedBody": true,
+        "errorMm": 0.047
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.6,
+        "body": "/Forklift/ForkRight",
+        "hitExpectedBody": true,
+        "errorMm": 0.006
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.6,
+        "unexpectedHit": false
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.7,
+        "body": "/Forklift/ForkLeft",
+        "hitExpectedBody": true,
+        "errorMm": 0.009
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.7,
+        "body": "/Forklift/ForkRight",
+        "hitExpectedBody": true,
+        "errorMm": 0.007
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.7,
+        "unexpectedHit": false
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.8,
+        "body": "/Forklift/ForkLeft",
+        "hitExpectedBody": true,
+        "errorMm": 0.029
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.8,
+        "body": "/Forklift/ForkRight",
+        "hitExpectedBody": true,
+        "errorMm": 0.019
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.8,
+        "unexpectedHit": false
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.9,
+        "body": "/Forklift/ForkLeft",
+        "hitExpectedBody": true,
+        "errorMm": 0.066
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.9,
+        "body": "/Forklift/ForkRight",
+        "hitExpectedBody": true,
+        "errorMm": 0.031
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.9,
+        "unexpectedHit": false
+      }
+    ]
+  },
+  "vanilla": {
+    "assetSHA256": "4be18c50da69cac95baeca4b4c6a3200216bd5e606e30fdcdea89ee9b290113e",
+    "tineHits": 14,
+    "tineTests": 14,
+    "gapFalseHits": 0,
+    "gapTests": 7,
+    "p95HeightErrorMm": 0.287,
+    "samples": [
+      {
+        "condition": "on_tine",
+        "fraction": 0.3,
+        "body": "/Toyota_8FGCU25/Links/ForkL",
+        "hitExpectedBody": true,
+        "errorMm": 0.12
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.3,
+        "body": "/Toyota_8FGCU25/Links/ForkR",
+        "hitExpectedBody": true,
+        "errorMm": 0.12
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.3,
+        "unexpectedHit": false
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.4,
+        "body": "/Toyota_8FGCU25/Links/ForkL",
+        "hitExpectedBody": true,
+        "errorMm": 0.12
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.4,
+        "body": "/Toyota_8FGCU25/Links/ForkR",
+        "hitExpectedBody": true,
+        "errorMm": 0.12
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.4,
+        "unexpectedHit": false
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.5,
+        "body": "/Toyota_8FGCU25/Links/ForkL",
+        "hitExpectedBody": true,
+        "errorMm": 0.12
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.5,
+        "body": "/Toyota_8FGCU25/Links/ForkR",
+        "hitExpectedBody": true,
+        "errorMm": 0.12
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.5,
+        "unexpectedHit": false
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.6,
+        "body": "/Toyota_8FGCU25/Links/ForkL",
+        "hitExpectedBody": true,
+        "errorMm": 0.12
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.6,
+        "body": "/Toyota_8FGCU25/Links/ForkR",
+        "hitExpectedBody": true,
+        "errorMm": 0.12
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.6,
+        "unexpectedHit": false
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.7,
+        "body": "/Toyota_8FGCU25/Links/ForkL",
+        "hitExpectedBody": true,
+        "errorMm": 0.12
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.7,
+        "body": "/Toyota_8FGCU25/Links/ForkR",
+        "hitExpectedBody": true,
+        "errorMm": 0.12
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.7,
+        "unexpectedHit": false
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.8,
+        "body": "/Toyota_8FGCU25/Links/ForkL",
+        "hitExpectedBody": true,
+        "errorMm": 0.12
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.8,
+        "body": "/Toyota_8FGCU25/Links/ForkR",
+        "hitExpectedBody": true,
+        "errorMm": 0.12
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.8,
+        "unexpectedHit": false
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.9,
+        "body": "/Toyota_8FGCU25/Links/ForkL",
+        "hitExpectedBody": true,
+        "errorMm": 0.287
+      },
+      {
+        "condition": "on_tine",
+        "fraction": 0.9,
+        "body": "/Toyota_8FGCU25/Links/ForkR",
+        "hitExpectedBody": true,
+        "errorMm": 0.287
+      },
+      {
+        "condition": "between_tines",
+        "fraction": 0.9,
+        "unexpectedHit": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "bench-vise": {
+    "label": "Crossbar",
+    "vanilla": {
+      "target": "/BenchVise/SpindleAndHandle/SlidingTommyBar",
+      "samples": 256,
+      "within1mm": 39,
+      "within2mm": 48,
+      "within5mm": 256
+    },
+    "matrix": {
+      "target": "/HEUER_100120/MovingJaw/Spindle/SlidingBar/BarAndFlaredStops",
+      "samples": 256,
+      "within1mm": 0,
+      "within2mm": 0,
+      "within5mm": 0
+    }
+  },
+  "conveyor": {
+    "label": "Belt web",
+    "vanilla": {
+      "target": "/Conveyor/EndlessBelt/Web",
+      "samples": 256,
+      "within1mm": 134,
+      "within2mm": 198,
+      "within5mm": 256
+    },
+    "matrix": {
+      "target": "/Conveyor/Belt/Loop",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    }
+  },
+  "dial-caliper": {
+    "label": "Moving outside jaw",
+    "vanilla": {
+      "target": "/DialCaliper/MeasuringSlide/OutsideJaw",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    },
+    "matrix": {
+      "target": "/Caliper/Carriage/OutsideJaw",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    }
+  },
+  "forklift": {
+    "label": "Left fork forging",
+    "vanilla": {
+      "target": "/Forklift/Travel/MastTilt/CarriageLift/ForkCarriage/Fork_L/ForgedTine",
+      "samples": 256,
+      "within1mm": 46,
+      "within2mm": 100,
+      "within5mm": 144
+    },
+    "matrix": {
+      "target": "/Forklift/ForkLeft/Visual/ForkLeft/Mast/InnerStage/Carriage/ForkLeft/Forging",
+      "samples": 256,
+      "within1mm": 252,
+      "within2mm": 253,
+      "within5mm": 256
+    }
+  },
+  "locking-pliers": {
+    "label": "Moving jaw forging",
+    "vanilla": {
+      "target": "/LockingPliers/SwingJaw/MovingJawForging",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    },
+    "matrix": {
+      "target": "/KNIPEX_4104250/LowerJaw/ForgedSwingJaw",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    }
+  },
+  "pallet-jack": {
+    "label": "Left fork channel",
+    "vanilla": {
+      "target": "/PalletJack/LiftCarriage/WeldedFrame/LeftFork",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    },
+    "matrix": {
+      "target": "/H1043/LiftFrame/Weldment34/Fork_L/FoldedChannel",
+      "samples": 256,
+      "within1mm": 0,
+      "within2mm": 0,
+      "within5mm": 0
+    }
+  },
+  "platform-scale": {
+    "label": "Weighing deck",
+    "vanilla": {
+      "target": "/PlatformScale/WeighingPlatform/VulcanizedRubberTop",
+      "samples": 256,
+      "within1mm": 138,
+      "within2mm": 138,
+      "within5mm": 142
+    },
+    "matrix": {
+      "target": "/Detecto854F100P/Weighing/Deck/WorkingTop",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    }
+  },
+  "roll-up-door": {
+    "label": "Bottom seal",
+    "vanilla": {
+      "target": "/RollUpDoor/Curtain/BottomRail/CompressibleAstragal",
+      "samples": 256,
+      "within1mm": 86,
+      "within2mm": 132,
+      "within5mm": 193
+    },
+    "matrix": {
+      "target": "/Door/BottomAssembly/BottomSeal",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    }
+  },
+  "skyjack": {
+    "label": "Main platform floor",
+    "vanilla": {
+      "target": "/Skyjack/Platform/MainFloor",
+      "samples": 256,
+      "within1mm": 2,
+      "within2mm": 3,
+      "within5mm": 134
+    },
+    "matrix": {
+      "target": "/EC4415/Platform/Fixed/WalkingPlate",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    }
+  },
+  "tape-dispenser": {
+    "label": "Pressure roller",
+    "vanilla": {
+      "target": "/TapeDispenser/PressureRoller/RubberPressureWheel",
+      "samples": 256,
+      "within1mm": 183,
+      "within2mm": 186,
+      "within5mm": 195
+    },
+    "matrix": {
+      "target": "/H180/Chassis/PressureRoller/Drum",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    }
+  },
+  "tape-measure": {
+    "label": "End hook lip",
+    "vanilla": {
+      "target": "/TapeMeasure/EndHook/PiercedFrontLip",
+      "samples": 256,
+      "within1mm": 0,
+      "within2mm": 5,
+      "within5mm": 72
+    },
+    "matrix": {
+      "target": "/PowerLock/FloatingHook/Flange",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    }
+  },
+  "tool-drawer": {
+    "label": "Drawer floor",
+    "vanilla": {
+      "target": "/ToolCabinet/Drawers/FullWidthDeep/Tray/Pan",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    },
+    "matrix": {
+      "target": "/RollCab58714/Drawers/A1/Box/Floor",
+      "samples": 256,
+      "within1mm": 256,
+      "within2mm": 256,
+      "within5mm": 256
+    }
+  }
+}

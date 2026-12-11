@@ -1,0 +1,56 @@
+[
+  {
+    "inputMm": 0,
+    "astraDeg": 0,
+    "matrixDeg": 0,
+    "nominalDeg": 0
+  },
+  {
+    "inputMm": 0.3175,
+    "astraDeg": 0,
+    "matrixDeg": 45,
+    "nominalDeg": 45
+  },
+  {
+    "inputMm": 0.635,
+    "astraDeg": 0,
+    "matrixDeg": 90,
+    "nominalDeg": 90
+  },
+  {
+    "inputMm": 0.9525,
+    "astraDeg": 0,
+    "matrixDeg": 134.99999999999997,
+    "nominalDeg": 135
+  },
+  {
+    "inputMm": 1.27,
+    "astraDeg": 0,
+    "matrixDeg": 180,
+    "nominalDeg": 180
+  },
+  {
+    "inputMm": 0.9525,
+    "astraDeg": 0,
+    "matrixDeg": 134.99999999999997,
+    "nominalDeg": 135
+  },
+  {
+    "inputMm": 0.635,
+    "astraDeg": 0,
+    "matrixDeg": 90,
+    "nominalDeg": 90
+  },
+  {
+    "inputMm": 0.3175,
+    "astraDeg": 0,
+    "matrixDeg": 45,
+    "nominalDeg": 45
+  },
+  {
+    "inputMm": 0,
+    "astraDeg": 0,
+    "matrixDeg": 0,
+    "nominalDeg": 0
+  }
+]

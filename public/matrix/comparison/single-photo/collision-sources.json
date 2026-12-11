@@ -1,0 +1,269 @@
+{
+  "bench-vise": {
+    "vanilla": {
+      "asset": "bench-vise",
+      "method": "vanilla",
+      "source": "bench-vise.usdz",
+      "sha256": "d7609dd946e447c46f6fb7131472f5777daa54f7d4efc814c52698baf057c52c",
+      "root": "/BenchVise",
+      "configuration": {
+        "operation": "JointSimulation"
+      },
+      "shapeInstances": 15
+    },
+    "matrix": {
+      "asset": "bench-vise",
+      "method": "matrix",
+      "source": "current.usdz",
+      "sha256": "208666523d6d1de114c2cb01feb21b3c273d3d386f6afe721e9c1b9400986ed6",
+      "root": "/HEUER_100120",
+      "configuration": {
+        "appearance": "ClassColor"
+      },
+      "shapeInstances": 0
+    }
+  },
+  "conveyor": {
+    "vanilla": {
+      "asset": "conveyor",
+      "method": "vanilla",
+      "source": "conveyor.usdz",
+      "sha256": "946eef9ecea394d1cd124979de208687cb6a42494e8e198a41f3dce409b2d273",
+      "root": "/Conveyor",
+      "configuration": {},
+      "shapeInstances": 9
+    },
+    "matrix": {
+      "asset": "conveyor",
+      "method": "matrix",
+      "source": "current.usdz",
+      "sha256": "5c2e3194b9fa8a919688116923569ad92acf2c8b70417c63fa1f4420f7e8bd95",
+      "root": "/Conveyor",
+      "configuration": {
+        "configuration": "ready"
+      },
+      "shapeInstances": 1877
+    }
+  },
+  "dial-caliper": {
+    "vanilla": {
+      "asset": "dial-caliper",
+      "method": "vanilla",
+      "source": "dial-caliper.usdz",
+      "sha256": "be6e07cc60ae4d3fc4373c94bb562f3cd9a8132ef6dbe46c27d5965ba15a160a",
+      "root": "/DialCaliper",
+      "configuration": {
+        "operation": "freeSlide"
+      },
+      "shapeInstances": 8
+    },
+    "matrix": {
+      "asset": "dial-caliper",
+      "method": "matrix",
+      "source": "Starrett_120A_6.usdz",
+      "sha256": "2a9a4c37538a878f88927e1a660154abec6275c937556d2ff270686814d4aaaf",
+      "root": "/Caliper",
+      "configuration": {},
+      "shapeInstances": 483
+    }
+  },
+  "locking-pliers": {
+    "vanilla": {
+      "asset": "locking-pliers",
+      "method": "vanilla",
+      "source": "locking-pliers.usdz",
+      "sha256": "b85cea245563fe3fd2fca351e04a114f5b91d5015366e195c9fe13db53cf9eb5",
+      "root": "/LockingPliers",
+      "configuration": {
+        "motionMode": "Dynamics"
+      },
+      "shapeInstances": 9
+    },
+    "matrix": {
+      "asset": "locking-pliers",
+      "method": "matrix",
+      "source": "current.usdz",
+      "sha256": "df25ee879ed1178511755915fa8e64a537f010198a0335fa43964ed877378f8f",
+      "root": "/KNIPEX_4104250",
+      "configuration": {
+        "surfaceStudy": "articleBlocks",
+        "workingPosition": "rest"
+      },
+      "shapeInstances": 413
+    }
+  },
+  "pallet-jack": {
+    "vanilla": {
+      "asset": "pallet-jack",
+      "method": "vanilla",
+      "source": "pallet-jack.usdz",
+      "sha256": "cbef45c0de18a50e86b004e6e5cbdf4fea255a749a26c4bf6eca68098ff496a7",
+      "root": "/PalletJack",
+      "configuration": {},
+      "shapeInstances": 37
+    },
+    "matrix": {
+      "asset": "pallet-jack",
+      "method": "matrix",
+      "source": "pallet-jack.usdz",
+      "sha256": "423425eb78152552dd45a3b5e318e4f5680b83392dc02bf64467bea7f68cb7be",
+      "root": "/H1043",
+      "configuration": {},
+      "shapeInstances": 0
+    }
+  },
+  "roll-up-door": {
+    "vanilla": {
+      "asset": "roll-up-door",
+      "method": "vanilla",
+      "source": "roll-up-door.usdz",
+      "sha256": "5356e064faeab0a6ac453f78f7c688f5d044a6d655f87bc62e60e748d9fcd837",
+      "root": "/RollUpDoor",
+      "configuration": {},
+      "shapeInstances": 86
+    },
+    "matrix": {
+      "asset": "roll-up-door",
+      "method": "matrix",
+      "source": "current.usdz",
+      "sha256": "42f8a403b7494e3170e32fff13f9f236ababb23fee9349bff622ded2d5deb12e",
+      "root": "/Door",
+      "configuration": {
+        "witnessInk": "Printed",
+        "inspectionFinish": "DocumentedFamilies",
+        "position": "ClosedLocked"
+      },
+      "shapeInstances": 1972
+    }
+  },
+  "tape-dispenser": {
+    "vanilla": {
+      "asset": "tape-dispenser",
+      "method": "vanilla",
+      "source": "tape-dispenser.usdz",
+      "sha256": "dbe6caec9bdf2091a4fe9c6eeedc187e7e7c7301d1f3cd2c12ffe8470dfe2261",
+      "root": "/TapeDispenser",
+      "configuration": {
+        "motion": "simulation"
+      },
+      "shapeInstances": 9
+    },
+    "matrix": {
+      "asset": "tape-dispenser",
+      "method": "matrix",
+      "source": "tape-dispenser.usdz",
+      "sha256": "282805781c9fcbeec9e405f81d03d16ea2cb140ec205bd62fe3aef405d3bd6a2",
+      "root": "/H180",
+      "configuration": {},
+      "shapeInstances": 45
+    }
+  },
+  "tape-measure": {
+    "vanilla": {
+      "asset": "tape-measure",
+      "method": "vanilla",
+      "source": "tape-measure.usdz",
+      "sha256": "ca94af794661e7d8c65eb5c9adeb9e409f92d991f4bdbd73c47d06d35220c0bf",
+      "root": "/TapeMeasure",
+      "configuration": {},
+      "shapeInstances": 2
+    },
+    "matrix": {
+      "asset": "tape-measure",
+      "method": "matrix",
+      "source": "current.usdz",
+      "sha256": "a4d5d5c55994169ef5e713444da0ed38a9b17936b1c6c9b7908eb6469e42a82f",
+      "root": "/PowerLock",
+      "configuration": {
+        "thumbLock": "free",
+        "bladePresentation": "boardUse",
+        "extension": "stowed",
+        "hookBearing": "pushed"
+      },
+      "shapeInstances": 17
+    }
+  },
+  "tool-drawer": {
+    "vanilla": {
+      "asset": "tool-drawer",
+      "method": "vanilla",
+      "source": "tool-drawer.usdz",
+      "sha256": "c1383552e33285b704ba7ffe428baa4b84479a2aead2210af03f142b2374b007",
+      "root": "/ToolCabinet",
+      "configuration": {},
+      "shapeInstances": 80
+    },
+    "matrix": {
+      "asset": "tool-drawer",
+      "method": "matrix",
+      "source": "current.usdz",
+      "sha256": "ebfa3d2d7ae90d583166a39d3cd3da641a7f5dfdc43098eb596f8998d90aacbe",
+      "root": "/RollCab58714",
+      "configuration": {},
+      "shapeInstances": 271
+    }
+  },
+  "platform-scale": {
+    "vanilla": {
+      "asset": "platform-scale",
+      "method": "vanilla",
+      "source": "platform-scale.usdz",
+      "sha256": "f171748f234625a12072a3b608db46529d744b18afffe9bd5d8ddf6f35d04232",
+      "root": "/PlatformScale",
+      "configuration": {},
+      "shapeInstances": 8
+    },
+    "matrix": {
+      "asset": "platform-scale",
+      "method": "matrix",
+      "source": "current.usdz",
+      "sha256": "806ee34b583a7f648e6786897bc9a6149a288446c4a094cab6a38f5fd0b3c76d",
+      "root": "/Detecto854F100P",
+      "configuration": {},
+      "shapeInstances": 379
+    }
+  },
+  "forklift": {
+    "vanilla": {
+      "asset": "forklift",
+      "method": "vanilla",
+      "source": "forklift.usdz",
+      "sha256": "1737e2a23b89166079671cd6635601d75b496bd7b63de9ee462f0b3fc18b632a",
+      "root": "/Forklift",
+      "configuration": {},
+      "shapeInstances": 18
+    },
+    "matrix": {
+      "asset": "forklift",
+      "method": "matrix",
+      "source": "Toyota 8FGCU25 - revised cab.usdz",
+      "sha256": "31fa4c5eccbd6fca02c2fac863760e4cbc7666512822a392e01e92d572bb31ff",
+      "root": "/Forklift",
+      "configuration": {
+        "service": "Closed",
+        "study": "Live"
+      },
+      "shapeInstances": 3591
+    }
+  },
+  "skyjack": {
+    "vanilla": {
+      "asset": "skyjack",
+      "method": "vanilla",
+      "source": "skyjack.usdz",
+      "sha256": "adaccbd286af965830f79f3447490bc62b50432faa630d7ccb3d681096ccd8d2",
+      "root": "/Skyjack",
+      "configuration": {},
+      "shapeInstances": 48
+    },
+    "matrix": {
+      "asset": "skyjack",
+      "method": "matrix",
+      "source": "EC4415-finish.usdz",
+      "sha256": "a0847e8dab9b734f2c4df13d136aead9c8da29c7b0595ee4b0110161da9813c4",
+      "root": "/EC4415",
+      "configuration": {},
+      "shapeInstances": 846
+    }
+  }
+}

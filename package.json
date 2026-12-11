@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "cannon-es": "^0.20.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "^0.170.0"
+  },
+  "name": "interaction-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
