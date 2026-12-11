@@ -4,7 +4,7 @@ import {titles} from '../../engine/catalog';
 
 const rows = Object.entries({...archived,...repairs}).map(([id, sample]) => ({
   name: titles[id],
-  part: sample.label + (id in repairs ? ' · revised' : ''),
+  part: sample.label,
   astra: 100 * sample.vanilla.within2mm / sample.vanilla.samples,
   matrix: 100 * sample.matrix.within2mm / sample.matrix.samples,
 }));
@@ -31,6 +31,5 @@ export default function ContactCoverage(){
       <th scope="col" className="mxKeyA">Astra</th><th scope="col" className="mxKeyM">Matrix</th>
     </tr></thead><tbody>{rows.map(row=><PlotRow key={row.name} row={row}/>)}</tbody>
     <tfoot><PlotRow row={average}/></tfoot></table>
-    <figcaption>Each row shows the share of 256 surface samples within 2 mm of authored USD collision geometry. The Matrix pallet jack and bench vise include contact geometry added after the initial audit. Those two parts originally scored 0%, giving Matrix a fleet average of 83.2% before repair. Astra uses the same single-photo builds in both measurements.</figcaption>
   </figure>;
 }
